@@ -1,0 +1,167 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f5;
+    color: #26332b;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #245c43;
+    color: white;
+    padding: 25px 8%;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    text-align: center;
+}
+
+header p {
+    margin-bottom: 0;
+    color: #dcebe1;
+    text-align: center;
+}
+
+/* Main content */
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+    font-size: 21px;
+}
+
+/* Nutrition summary */
+.nutrition-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.nutrition-card {
+    background-color: #edf5ef;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.nutrition-card h3 {
+    font-size: 14px;
+    color: #607568;
+    margin-top: 0;
+}
+
+.nutrition-card p {
+    font-size: 23px;
+    font-weight: bold;
+    color: #245c43;
+    margin-bottom: 0;
+}
+
+/* Food form */
+#food-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #d5ded7;
+    border-radius: 7px;
+    font-size: 15px;
+    width: 100%;
+    background-color: white;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #77a98a;
+    border-color: #245c43;
+}
+
+button {
+    background-color: #245c43;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    margin-left: 15px;
+}
+
+button:hover {
+    background-color: #19452f;
+}
+
+/* Food history */
+#food-history {
+    min-height: 100px;
+}
+
+footer {
+    text-align: center;
+    color: #718078;
+    padding: 20px;
+}
+          /* Time code*/
+.food-time { 
+    font-size: larger;
+    color: rgb(0, 123, 255);
+    padding: 10px;
+      
+}
+.food-details {
+    font-size: large;
+    font-family: Arial;
+    font-weight: bold;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    header {
+        padding: 22px 20px;
+    }
+
+    .nutrition-cards {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
+       
+    

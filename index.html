@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriCalc</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>NutriCalc</h1>
+        <p>Your daily food log</p>
+    </header>
+
+    <main>
+
+        <!-- Daily Nutrition Summary -->
+        <section id="nutrition-summary">
+            <h2>Today's Nutrition</h2>
+
+            <div class="nutrition-cards">
+
+                <div class="nutrition-card">
+                    <h3>Protein</h3>
+                    <p id="total-protein">0 g</p>
+                </div>
+
+                <div class="nutrition-card">
+                    <h3>Calories</h3>
+                    <p id="total-calories">0 kcal</p>
+                </div>
+
+                <div class="nutrition-card">
+                    <h3>Fibre</h3>
+                    <p id="total-fibre">0 g</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Add Food Form -->
+        <section id="add-food">
+            <h2>Food Counter</h2>
+
+            <form id="food-form">
+
+                <label for="food-search">Food name</label>
+                <input
+                    type="text"
+                    id="food-search"
+                    placeholder="Example: Idli, Dosa, Rice, Fish curry"
+                    required
+                >
+
+                <label for="quantity">Quantity</label>
+                <input
+                    type="number"
+                    id="quantity"
+                    min="0.1"
+                    step="any"
+                    placeholder="Enter quantity"
+                    required
+                >
+
+                <label for="unit">Unit</label>
+                <select id="unit">
+                    <option value="g">Grams (g)</option>
+                    <option value="ml">Millilitres (ml)</option>
+                    <option value="piece">Piece</option>
+                    <option value="glass">Glass</option>
+                </select>
+                
+                <button type="submit">Add Food</button>
+
+            </form>
+            
+        </section>
+        <section id="food-history">
+                <h2>Consequences of hunger</h2>
+                <ul id="food-list"></ul>
+                </section>
+
+            </main>
+
+    <footer>
+        <p>Track your protein — Track your growth.</p>
+    </footer>
+
+</body>
+</html>
